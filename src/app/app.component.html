@@ -1,0 +1,7 @@
+<div *ngIf="!isLoggedIn">
+<app-login (loginSuccess)="handleLoginSuccess()"></app-login>
+</div>
+
+<div *ngIf="isLoggedIn">
+<app-dashboard></app-dashboard>
+</div>
